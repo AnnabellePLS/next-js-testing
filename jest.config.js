@@ -1,3 +1,4 @@
+//10 minutes into the video https://www.youtube.com/watch?v=AS79oJ3Fcf0
 const nextJest = require('next/jest')
 
 const createJestConfig = nextJest({
